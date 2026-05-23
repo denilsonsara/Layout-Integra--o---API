@@ -1,0 +1,133 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Georgia, serif;
+  background-color: #ffffff;
+  color: #333;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #eef0e8;
+  padding: 20px 32px;
+}
+
+.header h1 {
+  background-color: #dde0d4;
+  padding: 10px 20px;
+  font-size: 1.1rem;
+  font-weight: normal;
+  max-width: 400px;
+  width: 100%;
+}
+
+.form-busca {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.form-busca input {
+  padding: 10px 16px;
+  border: 1px solid #ccc;
+  background-color: #e8ebe0;
+  font-size: 0.9rem;
+  width: 220px;
+  outline: none;
+}
+
+.form-busca input:focus {
+  border-color: #999;
+  background-color: #fff;
+}
+
+.form-busca button {
+  padding: 10px 20px;
+  background-color: #eef0e8;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.form-busca button:hover {
+  background-color: #dde0d4;
+}
+
+.secao-subtitulo {
+  text-align: center;
+  padding: 36px 32px 16px;
+}
+
+.secao-subtitulo p {
+  display: inline-block;
+  background-color: #e8e8e8;
+  padding: 10px 60px;
+  font-size: 1rem;
+  color: #444;
+}
+
+.secao-conteudo {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 24px 80px 48px;
+  align-items: flex-start;
+}
+
+.bloco-imagem {
+  flex: 0 0 380px;
+  background-color: #e0e0e0;
+  min-height: 440px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bloco-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.bloco-info {
+  flex: 1;
+  max-width: 340px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.info-texto {
+  background-color: #e8e8e8;
+  padding: 12px 20px;
+  font-size: 0.95rem;
+  color: #444;
+  width: 100%;
+}
+
+.bloco-botoes {
+  display: flex;
+  gap: 160px;
+  margin-left: auto;
+}
+
+.btn-voltar,
+.btn-avancar {
+  padding: 10px 28px;
+  background-color: #e8e8e8;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.btn-voltar:hover,
+.btn-avancar:hover {
+  background-color: #d4d4d4;
+}
