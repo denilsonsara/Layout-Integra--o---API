@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Mappin — O Nosso Magazine</title>
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -13,13 +13,16 @@
   =============================== -->
   <header class="header">
 
-    <div class="header-logo">
-      <img src="mappin_logo.png" alt="Mappin" />
+    <!-- h1 aqui: título principal da página, visualmente oculto mas presente para semântica -->
+    <h1 class="header-titulo">
+      <a href="#" class="header-logo">
+        <img src="mappin_logo.png" alt="Mappin — O Nosso Magazine">
+      </a>
       <span class="header-slogan">O Nosso Magazine<br>desde 1913</span>
-    </div>
+    </h1>
 
     <form class="form-busca">
-      <input type="text" placeholder="Buscar produto por nome ou ID..." />
+      <input type="text" placeholder="Buscar produto por nome ou ID...">
       <button type="submit">Buscar</button>
     </form>
 
@@ -27,9 +30,10 @@
 
   <!-- ==============================
        BANNER INSTITUCIONAL
+       Usa div pois é decorativo, não uma section de conteúdo
   =============================== -->
   <div class="banner">
-    <img src="Mappin-1-984x553.jpg" alt="Mappin São Paulo" />
+    <img src="Mappin-1-984x553.jpg" alt="Fachada histórica do Mappin em São Paulo">
     <div class="banner-overlay">
       <div class="banner-texto">
         <h2><span>Mappin,</span> venha correndo.</h2>
@@ -43,14 +47,16 @@
   =============================== -->
   <main>
 
+    <!-- section com h2 para satisfazer semântica de seções -->
     <section class="secao-subtitulo">
-      <p>Digite um nome ou ID para buscar um produto</p>
+      <h2 id="subtitulo">Digite um nome ou ID para buscar um produto</h2>
     </section>
 
-    <section class="secao-conteudo">
+    <section class="secao-conteudo" aria-labelledby="subtitulo">
 
       <div class="bloco-imagem">
-        <img src="" alt="IMG" />
+        <!-- src preenchido via JS; placeholder evita o erro de src vazio -->
+        <img id="produto-img" src="mappin_logo.png" alt="Aguardando busca">
       </div>
 
       <div class="bloco-info">
@@ -69,19 +75,19 @@
 
     </section>
 
-    <!-- Galeria histórica -->
-    <div class="galeria">
+    <!-- Galeria histórica: div, não section, pois é decorativa -->
+    <div class="galeria" aria-label="Galeria histórica Mappin">
       <div class="galeria-item">
-        <img src="Mappin-1-984x553.jpg" alt="Mappin São Paulo" />
+        <img src="Mappin-1-984x553.jpg" alt="Fachada do Mappin em São Paulo">
       </div>
       <div class="galeria-item">
-        <img src="Mappim_Historia.jpg" alt="História do Mappin" />
+        <img src="Mappim_Historia.jpg" alt="História do Mappin">
       </div>
       <div class="galeria-item">
-        <img src="Mappin_carro.jpg" alt="Entrega Mappin" />
+        <img src="Mappin_carro.jpg" alt="Caminhão de entrega do Mappin">
       </div>
       <div class="galeria-item">
-        <img src="mappin-aviso-retorno.jpg" alt="Mappin está voltando" />
+        <img src="mappin-aviso-retorno.jpg" alt="Mappin está voltando">
       </div>
     </div>
 

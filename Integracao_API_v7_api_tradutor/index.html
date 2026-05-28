@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mappin — O Nosso Magazine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+
+    <h1 class="header-titulo">
+      <a href="#" class="header-logo">
+        <img src="mappin_logo.png" alt="Mappin — O Nosso Magazine">
+      </a>
+      <span class="header-slogan">O Nosso Magazine<br>desde 1913</span>
+    </h1>
+
+    <form class="form-busca">
+      <input type="text" placeholder="Buscar produto por nome ou código">
+      <button type="submit">Buscar</button>
+    </form>
+
+  </header>
+
+  <div class="banner">
+    <img src="Mappin-1-984x553.jpg" alt="Fachada histórica do Mappin em São Paulo">
+    <div class="banner-overlay">
+      <div class="banner-texto">
+        <h2><span>Mappin,</span> venha correndo.</h2>
+        <p>A loja mais querida de São Paulo está de volta.</p>
+      </div>
+    </div>
+  </div>
+
+  <main>
+
+    <section class="secao-subtitulo">
+      <h2 id="subtitulo">Digite um nome ou ID para buscar um produto</h2>
+    </section>
+
+    <section class="secao-conteudo" aria-labelledby="subtitulo">
+
+      <h2 class="sr-only">Detalhes do produto</h2>
+
+      <div class="bloco-imagem">
+        <img id="produto-img" src="mappin_logo.png" alt="Aguardando busca">
+      </div>
+
+      <div class="bloco-info">
+
+        <p class="info-texto">Valor:</p>
+        <p class="info-texto">Marca:</p>
+        <p class="info-texto">Estoque:</p>
+        <p class="info-texto">Descrição:</p>
+
+        <div class="bloco-botoes">
+          <button type="button" class="btn-voltar">Voltar</button>
+          <button type="button" class="btn-avancar">Avançar</button>
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="galeria">
+      <h2 class="sr-only">Galeria histórica Mappin</h2>
+      <div class="galeria-item">
+        <img src="Mappin-1-984x553.jpg" alt="Fachada do Mappin em São Paulo">
+      </div>
+      <div class="galeria-item">
+        <img src="Mappim_Historia.jpg" alt="História do Mappin">
+      </div>
+      <div class="galeria-item">
+        <img src="Mappin_carro.jpg" alt="Caminhão de entrega do Mappin">
+      </div>
+      <div class="galeria-item">
+        <img src="mappin-aviso-retorno.jpg" alt="Mappin está voltando">
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <span>Mappin</span> — O Nosso Magazine &nbsp;·&nbsp; São Paulo, Brasil &nbsp;·&nbsp; Desde 1913
+  </footer>
+
+  <script src="api.js"></script>
+
+</body>
+</html>
